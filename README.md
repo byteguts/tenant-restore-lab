@@ -29,6 +29,8 @@ On systems where Python 3 is named `python3`, use that command instead. Keep Pyt
 python trial3.py
 ```
 
+**Watch an open transaction in the browser.** Run `python observe_restore.py --pause` to refresh the board between the third and fourth writes. Omit `--pause` to run both [extra checks](EXTRA-CHECKS.md) automatically, including a task title swap that a comments-only comparison misses.
+
 ## What you can prove
 
 | Experiment | Deliberate change | Expected result |
